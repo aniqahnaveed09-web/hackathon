@@ -1,0 +1,46 @@
+
+@font-face {
+    font-family: roboto;
+    src: url(Roboto/Roboto-VariableFont_wdth\,wght.ttf)
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: roboto;
+}
+
+.navbar{
+    background-color: #00000033;
+}
+
+.hero-01>div{
+    padding-left: 20px;
+}
+
+
+
+
+.box-01{
+    background-color: white;
+     border-radius: 5px;
+     padding-top: 10px;
+     margin:3px;
+     
+}
+
+
+.gray{
+    background-color: white;
+}
+
+
+.album{
+    background-color: #111827;
+}
+
+.crousal{
+    background-color: #EEF1F7;
+    margin-top: 100px;
+}
