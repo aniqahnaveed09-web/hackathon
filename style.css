@@ -44,3 +44,53 @@
     background-color: #EEF1F7;
     margin-top: 100px;
 }
+
+.tablet{
+    margin-bottom: 100px;
+}
+
+
+.color{
+    background-color: #EEF1F7;
+}
+
+.card-body:hover{
+    background-color: #0066FF;
+}
+
+.btn:hover{
+    background-color: #EEF1F7;
+    color: #111827;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(0,0,0,.125);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: transparent;
+    color: inherit;
+}
+
+.accordion-body {
+    color: #4b5563;
+    padding-top: 0;
+}
+@media(max-width: 814px){
+    .list{
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media(max-width :973.33px){
+    .ul{
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+
+
+
